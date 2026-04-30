@@ -8,7 +8,7 @@ The **Weather Dashboard Application** is a responsive web application developed 
 
 ## 🚀 Live Demo
 
-👉 **Live Application:** https://your-live-link.vercel.app
+👉 **Live Application:** https://weather-react-app-peach.vercel.app/
 
 ---
 
@@ -57,7 +57,7 @@ weatherapp/
 ### 1. Clone the Repository
 
 ```
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/daveena-navarathnam/Weather-React-App.git
 cd weather-app
 ```
 
@@ -72,7 +72,7 @@ npm install
 Create a `.env` file in the root directory and add:
 
 ```
-VITE_API_KEY=your_api_key_here
+VITE_API_KEY
 ```
 
 ### 4. Run the Application
@@ -138,10 +138,8 @@ Implemented using:
 
 ## 👤 Author
 
-**Your Name**
-GitHub: https://github.com/your-username
+**Daveena Navarathnam**
 
----
 
 ## 📄 License
 
